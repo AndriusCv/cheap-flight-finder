@@ -1,0 +1,17 @@
+{
+  "name": "cheap-flight-finder",
+  "owner": {
+    "name": "Andrius"
+  },
+  "metadata": {
+    "description": "Marketplace for the cheap-flight-finder Claude plugin."
+  },
+  "plugins": [
+    {
+      "name": "cheap-flight-finder",
+      "source": "./",
+      "description": "Find the cheapest real flight options, with verified discounts and true total cost.",
+      "version": "1.0.0"
+    }
+  ]
+}

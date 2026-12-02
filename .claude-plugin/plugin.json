@@ -1,0 +1,10 @@
+{
+  "name": "cheap-flight-finder",
+  "description": "Find the cheapest real flight options: searches carrier websites and deals pages alongside flight search engines, hunts verified promo codes and discounts, and ranks options by true total cost.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Andrius"
+  },
+  "license": "MIT",
+  "keywords": ["flights", "travel", "deals", "promo-codes", "skill"]
+}
